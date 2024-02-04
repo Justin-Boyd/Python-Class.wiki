@@ -1,7 +1,7 @@
 # Step 1
 
 * Create a new Python file in PyCharm.
-* Right-click the project you created previously, and select New  Python File. 
+* Right-click the project you created previously, and select New > Python File. 
 
 # Step 2
 
