@@ -80,7 +80,7 @@ print(servicePorts)
 # Final Code
 
 ```
-""""Lab Objective: Understand how to work with user-defined dictionaries to control the program flow."""
+"""Lab Objective: Understand how to work with user-defined dictionaries to control the program flow."""
 
 servicePorts = {}
 
