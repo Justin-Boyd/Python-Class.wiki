@@ -7,6 +7,7 @@ num1 = 10
 num2 = 0
 div = num1 / num2
 print(div)
+
 num3 = 15
 num4 = 20
 sum = num3 + num4
@@ -29,16 +30,16 @@ Process finished with the exit code 1
 
 ```
 try:
-num1 = 10
-num2 = 0
-div = num1 / num2
-print(div)
+    num1 = 10
+    num2 = 0
+    div = num1 / num2
+    print(div)
 except:
-print("Cannot calculate it")
-num3 = 15
-num4 = 20
-sum = num3 + num4
-print(sum)
+    print("Cannot calculate it")
+    num3 = 15
+    num4 = 20
+    sum = num3 + num4
+    print(sum)
 =================================================================
 <Output in here>
 Cannot calculate it
@@ -66,14 +67,14 @@ Process finished with the exit code 0
 ```
 age = 13
 try:
-if age < 18:
-raise Exception("The user is younger than 18.")
+    if age < 18:
+        raise Exception("The user is younger than 18.")
 except Exception as error:
-print(f"Error: {error}")
+    print(f"Error: {error}")
 else:
-print("No error has occurred.")
+    print("No error has occurred.")
 finally:
-print("This will always run.")
+    print("This will always run.")
 =================================================================
 <Output in here>
 Error: The user is younger than 18.
@@ -112,6 +113,7 @@ myfile = open("file.txt", "r")
 x = myfile.read()
 print(x)
 myfile.close()
+
 ==========================================================
 <Output in here>
 this is line 1
@@ -131,12 +133,13 @@ Process finished with exit code 0
 
 ```
 myfile = open("file.txt", "w")
-myfile.write(“When I write into the file; do I overwrite
-the content?")
+myfile.write(“When I write into the file; do I overwrite the content?")
 myfile.close()
+
 myfile = open("file.txt", "r")
 print(myfile.read())
 myfile.close()
+
 =============================================================
 <Output in here>
 When I write into the file; do I overwrite the content?
@@ -154,9 +157,11 @@ Process finished with exit code 0
 myfile = open("file.txt", "r")
 print(myfile.readline())
 myfile.close()
+
 myfile = open("file.txt", "r")
 print(myfile.readline(5))
 myfile.close()
+
 =================================================================
 <Output in here>
 This is the first line of my file.
@@ -175,9 +180,11 @@ Process finished with exit code 0
 myfile = open("file.txt", "w")
 myfile.write("save & close")
 myfile.close()
+
 myfile = open("file.txt", "r")
 print(myfile.read())
 myfile.close()
+
 =================================================================
 <Output in here>
 save & close
@@ -195,9 +202,11 @@ Process finished with exit code 0
 myfile = open("file.txt", "w")
 myfile.write("save only")
 myfile.flush()
+
 myfile = open("file.txt", "r")
 print(myfile.read())
 myfile.close()
+
 =================================================================
 <Output in here>
 save only
@@ -212,10 +221,12 @@ Process finished with exit code 0
 
 ```
 with open("file.txt", "w") as file:
-file.write("with open statements, no closing needed")
+    file.write("with open statements, no closing needed")
+
 with open("file.txt", "r") as file:
-data = file.read()
-print(data)
+    data = file.read()
+    print(data)
+
 =================================================================
 <Output in here>
 with open statements, no closing needed
@@ -248,6 +259,7 @@ Process finished with exit code 0
 ```
 import os
 os.system("ping 8.8.8.8")
+
 ================================================================
 <Output in here>
 Pinging 8.8.8.8 with 32 bytes of data:
@@ -271,16 +283,19 @@ Process finished with exit code 0
 
 ```
 import os
+
 os.system("ping 8.8.8.8 >> pingTest.txt")
+
 with open("pingTest.txt", "r") as file:
-for line in file:
-if "ms" in line:
-print("You have an internet connection.")
-break
-elif "unreachable" in line:
-print("You do not have an internet connection.")
-else:
-continue
+    for line in file:
+        if "ms" in line:
+            print("You have an internet connection.")
+            break
+        elif "unreachable" in line:
+            print("You do not have an internet connection.")
+        else:
+            continue
+
 ====================================================================
 <Output in here>
 You have an internet connection
@@ -295,7 +310,9 @@ Process finished with exit code 0
 
 ```
 import os
+
 print(os.listdir())
+
 =============================================
 <Output in here>
 ['file', 'pingTest.txt', 'try.py', 'users’]
@@ -311,10 +328,13 @@ Process finished with exit code 0
 ```
 #change the current path
 os.chdir(path)
+
 #create a new directory
 os.mkdir(newName)
+
 #delete a directory
 os.rmdir(deleteDirName)
+
 #rename the file
 os.rename(oldName.txt, newName.txt)
 ```
@@ -327,8 +347,10 @@ os.rename(oldName.txt, newName.txt)
 ```
 #get the path
 os.getcwd()
+
 #map all the files and directories
 os.walk(folderPath)
+
 #perform a stat system call on the given path
 os.stat(folderPath)
 ```
@@ -341,11 +363,13 @@ os.stat(folderPath)
 
 ```
 import datetime
+
 print("current date is{}".format(datetime.datetime.now()))
 h = datetime.datetime.now().hour
 m = datetime.datetime.now().minute
 s = datetime.datetime.now().second
 print("current date is {}:{}:{}".format(h,m,s))
+
 =============================================================
 <Output in here>
 current date is 2022-05-03 19:37:07.282371
@@ -362,6 +386,7 @@ Process finished with exit code 0
 
 ```
 import platform
+
 print("\n processer name is -> {}".format(platform.processor()))
 print("\n python compiler is -> {}".format(platform.python_compiler()))
 print("\n operation system is -> {}".format(platform.system()))
@@ -385,13 +410,14 @@ Process finished with exit code 0
 
 ```
 import random
+
 While True:
-user_guess = int(input("Guess a number between 1 and 10: "))
-randG = random.randint(1,10)
-if randG != user_guess:
-print("Wrong guess, the number is: {}".format(randG))
-else:
-print("Congrats, you guessed the number!")
+    user_guess = int(input("Guess a number between 1 and 10: "))
+    randG = random.randint(1,10)
+    if randG != user_guess:
+        print("Wrong guess, the number is: {}".format(randG))
+    else:
+        print("Congrats, you guessed the number!")
 =========================================================================
 <Output in here>
 Guess a number between 1 and 10: 5
@@ -410,12 +436,13 @@ Process finished with exit code 0
 
 ```
 str1 = "hello world"
+
 newStr = str1.split(" ")
 print("List result from using split: {}".format(newStr))
 for word in newStr:
-if word == "world":
-print("Found the word 'world'!")
-break
+    if word == "world":
+        print("Found the word 'world'!")
+        break
 ==========================================================
 <Output in here>
 List result from using split: ['hello', 'world']
@@ -430,10 +457,11 @@ Process finished with exit code 0
 
 ```
 with open("log.txt","r") as file:
-for line in file:
-if "ftp" in line:
-parsed = line.split(" ")
-print("Date:{}, OS:{}".format(parsed[0],parsed[1]))
+    for line in file:
+        if "ftp" in line:
+            parsed = line.split(" ")
+            print("Date:{}, OS:{}".format(parsed[0],parsed[1]))
+
 ==========================================================
 <Output in here>
 Date: 01/01/22, OS: macOS
