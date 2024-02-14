@@ -2,9 +2,15 @@ Welcome to the Python-Class wiki!
 
 # Kahoots
 
+Module 1: [https://create.kahoot.it/share/python-1/d151d254-4abc-4a1a-99c3-66a78d5e16e9](https://create.kahoot.it/share/python-1/d151d254-4abc-4a1a-99c3-66a78d5e16e9)
 
-Data Types & Conditions: https://create.kahoot.it/share/python-2/754cc526-d5a3-4f6e-82a9-c5e6e49112fe
+Module 2: h[ttps://create.kahoot.it/share/python-2/754cc526-d5a3-4f6e-82a9-c5e6e49112fe](ttps://create.kahoot.it/share/python-2/754cc526-d5a3-4f6e-82a9-c5e6e49112fe)
 
+Module 3: [https://create.kahoot.it/share/python-3/12d838ff-7d63-487d-8e10-bef4442450e3](https://create.kahoot.it/share/python-3/12d838ff-7d63-487d-8e10-bef4442450e3)
+
+Module 4: [https://create.kahoot.it/share/python-4/19bba10d-20ba-4473-9981-66fe8936754d](https://create.kahoot.it/share/python-4/19bba10d-20ba-4473-9981-66fe8936754d)
+
+Module 5: [https://create.kahoot.it/share/python-5/05c21de1-f46c-4e42-9b3a-ce08f06d24fd](https://create.kahoot.it/share/python-5/05c21de1-f46c-4e42-9b3a-ce08f06d24fd)
 
 
 # Additional Learning
