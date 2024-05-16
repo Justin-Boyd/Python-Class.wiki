@@ -38,7 +38,7 @@ D. It will display an indentation error.
   <summary>Answer</summary>
 
   ```
-  B
+  D
   ```
 </details>
 
@@ -113,7 +113,7 @@ D. 0
   <summary>Answer</summary>
 
   ```
-  B
+  D
   ```
 </details>
 
@@ -138,7 +138,7 @@ D. An error will occur because an exception was not added.
   <summary>Answer</summary>
 
   ```
-  B
+  C
   ```
 </details>
 
@@ -162,7 +162,7 @@ D. To check if the file is imported or directly executed
   <summary>Answer</summary>
 
   ```
-  B
+  D
   ```
 </details>
 
@@ -190,7 +190,7 @@ D. The command pass x
   <summary>Answer</summary>
 
   ```
-  B
+  A
   ```
 </details>
 
@@ -210,7 +210,7 @@ D. Because it is code
   <summary>Answer</summary>
 
   ```
-  B
+  C
   ```
 </details>
 
@@ -230,6 +230,6 @@ D. The server
   <summary>Answer</summary>
 
   ```
-  B
+  D
   ```
 </details>
