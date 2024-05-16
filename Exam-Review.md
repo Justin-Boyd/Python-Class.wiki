@@ -14,7 +14,7 @@ D. Debugging
   <summary>Answer</summary>
 
   ```
-  B
+  A
   ```
 </details>
 
