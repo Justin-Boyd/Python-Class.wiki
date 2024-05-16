@@ -22,6 +22,7 @@ while True:
 
 ```
 import socket
+
 my_socket = socket.socket()
 server_details = ("127.0.0.1", 1334)
 my_socket.connect(server_details)
